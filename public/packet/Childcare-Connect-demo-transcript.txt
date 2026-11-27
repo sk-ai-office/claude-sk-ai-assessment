@@ -1,0 +1,42 @@
+Childcare Connect demo video: transcript
+Narration is AI-generated (ElevenLabs) from Zaid Soomro's script. All records are fictional.
+
+I'm Zaid Soomro. This is my submission for the A.I. Solutions Architect assessment. The narration is A.I.-generated from my script.
+
+I wanted to build something concrete: a real service, complete enough that a ministry could pilot it quickly. It has two parts. First, find the problem. Second, solve it end to end.
+
+Part one is a discovery dashboard for government staff. It brings together eighty public evidence records across twenty-eight service issues.
+
+Staff can filter by ministry, by source, and by whether A.I. could genuinely help, or whether the fix is a service or policy change.
+
+Childcare had the most individual accounts. Parents describe applying while pregnant and still waiting. I've also heard it first-hand, from families and from providers.
+
+So part two is Childcare Connect: three separate apps, for providers, families and ministry staff, on one shared backend.
+
+The story follows the provider. Before approval, a provider prepares one licence application, and always sees the next step.
+
+The ministry reviewer reads the same case, and asks for one specific correction, tied to one answer.
+
+The provider sees that request right beside the answer it's about. Every earlier version stays in the history.
+
+Approval is a separate decision, made and recorded by a person, with a reason. Nothing is approved automatically.
+
+Approval opens the operating stage: one dashboard for families, funding and reports.
+
+Families can now find this provider. Age, schedule and sources are checked, and unknown availability stays clearly unknown.
+
+The family applies once, reviews exactly what's shared, and consents. Only this provider sees the application.
+
+The provider's reply appears in the family's own app: waitlist confirmed, with a date. No more calling around.
+
+Funding requests and reports go to the right ministry queue, with a status both sides can see.
+
+Now a difficult case. A family describes possible harm to a child. A fixed rule, not A.I., asks one question. If the answer is yes or not sure, the app stops, and shows nine one one, Social Services and police, before anything is sent.
+
+For the ministry, that report is flagged and moved to the top. A person decides, and records who they contacted.
+
+What's real: three apps on one backend, consent, review, and these safety rules, checked by more than ninety automated tests. What's simulated: no emails, no government sign-in, illustrative grant rules, and fictional records only.
+
+A.I. helped me build it, and it can help staff understand guidance or summarize changes. Decisions, consent and safety routing stay with clear rules and people.
+
+A pilot needs a service owner, real identity and privacy review, and approved hosting. The walkthrough, video, build record and source code are all linked from this page. Thank you.

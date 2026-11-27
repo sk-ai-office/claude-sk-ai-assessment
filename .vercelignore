@@ -1,0 +1,8 @@
+.env*
+data/
+tests/
+node_modules/
+.git/
+README.md
+artifacts/
+scripts/
