@@ -1,7 +1,7 @@
 import {useEffect, useRef, useState} from 'react';
 import {ArrowLeft, ArrowRight, ArrowUpRight, Search, Users, Building2, ClipboardCheck, Database, Check, ShieldCheck, Compass, FileText, PlayCircle, Github, AlertTriangle, ListChecks} from 'lucide-react';
 
-export const REPO_URL = 'https://github.com/soomrozaid/claude-sk-ai-assessment';
+export const REPO_URL = 'https://github.com/sk-ai-office/claude-sk-ai-assessment';
 import './submission.css';
 
 const CHAPTERS = [
